@@ -1,7 +1,7 @@
 {
-"commit": "7d5f8a52fe962fcc0755b9db285d44092baa1de9",
+"commit": "50341bb708a562357ccea0542a1f537d9dfb9233",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 897,
+"count": 907,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -4822,6 +4822,22 @@
 },
 {
 "dong": "화양읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4782025000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0000899",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 청도군 화양읍",
+"service": "싱크대막힘",
+"sido": "경북",
+"sigungu": "청도군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%B2%AD%EB%8F%84%EA%B5%B0-%ED%99%94%EC%96%91%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "화양읍",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4782025000:하수구막힘",
 "live_http": 200,
@@ -4835,6 +4851,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%B2%AD%EB%8F%84%EA%B5%B0-%ED%99%94%EC%96%91%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "청송읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4775025000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0000900",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 청송군 청송읍",
+"service": "싱크대막힘",
+"sido": "경북",
+"sigungu": "청송군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%B2%AD%EC%86%A1%EA%B5%B0-%EC%B2%AD%EC%86%A1%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "청송읍",
@@ -5059,6 +5091,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EB%B6%81%EA%B5%AC-%EC%A4%91%ED%9D%A5%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "양동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:2914057500:누수탐지",
+"live_http": null,
+"management_id": "LP0000901",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "광주 서구 양동",
+"service": "누수탐지",
+"sido": "광주",
+"sigungu": "서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EC%84%9C%EA%B5%AC-%EC%96%91%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "양동",
@@ -5651,6 +5699,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%8C%80%EC%A0%84-%EC%9C%A0%EC%84%B1%EA%B5%AC-%EC%A7%84%EC%9E%A0%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "은행선화동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:3014053500:누수탐지",
+"live_http": null,
+"management_id": "LP0000902",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대전 중구 은행선화동",
+"service": "누수탐지",
+"sido": "대전",
+"sigungu": "중구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EC%A0%84-%EC%A4%91%EA%B5%AC-%EC%9D%80%ED%96%89%EC%84%A0%ED%99%94%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "은행선화동",
@@ -11877,6 +11941,22 @@
 "url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%8F%99%EA%B5%AC-%EB%B0%A9%EC%96%B4%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "강동동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:3120054000:누수탐지",
+"live_http": null,
+"management_id": "LP0000903",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "울산 북구 강동동",
+"service": "누수탐지",
+"sido": "울산",
+"sigungu": "북구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%B6%81%EA%B5%AC-%EA%B0%95%EB%8F%99%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
 "dong": "온산읍",
 "hero": "",
 "landing_key": "landing:insungclean:3171025000:맨홀막힘",
@@ -12421,6 +12501,22 @@
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EA%B5%AC%EB%A1%80%EA%B5%B0-%EA%B5%AC%EB%A1%80%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "구례읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4673025000:하수구막힘",
+"live_http": null,
+"management_id": "LP0000904",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 구례군 구례읍",
+"service": "하수구막힘",
+"sido": "전남",
+"sigungu": "구례군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EA%B5%AC%EB%A1%80%EA%B5%B0-%EA%B5%AC%EB%A1%80%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "남평읍",
 "hero": "",
 "landing_key": "landing:insungclean:4617025000:누수탐지",
@@ -12483,6 +12579,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EB%AC%B4%EC%95%88%EA%B5%B0-%EB%AC%B4%EC%95%88%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "무안읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4684025000:하수구막힘",
+"live_http": null,
+"management_id": "LP0000905",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 무안군 무안읍",
+"service": "하수구막힘",
+"sido": "전남",
+"sigungu": "무안군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EB%AC%B4%EC%95%88%EA%B5%B0-%EB%AC%B4%EC%95%88%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "보성읍",
@@ -13622,6 +13734,22 @@
 },
 {
 "dong": "염치읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4420025000:변기막힘",
+"live_http": null,
+"management_id": "LP0000906",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 아산시 염치읍",
+"service": "변기막힘",
+"sido": "충남",
+"sigungu": "아산시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C-%EC%97%BC%EC%B9%98%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "염치읍",
 "hero": "",
 "landing_key": "landing:insungclean:4420025000:집수정청소",
 "live_http": 200,
@@ -13734,6 +13862,22 @@
 },
 {
 "dong": "청양읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4479025000:변기막힘",
+"live_http": null,
+"management_id": "LP0000907",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 청양군 청양읍",
+"service": "변기막힘",
+"sido": "충남",
+"sigungu": "청양군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EC%B2%AD%EC%96%91%EA%B5%B0-%EC%B2%AD%EC%96%91%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "청양읍",
 "hero": "",
 "landing_key": "landing:insungclean:4479025000:싱크대막힘",
 "live_http": 200,
@@ -13763,6 +13907,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EC%B2%AD%EC%96%91%EA%B5%B0-%EC%B2%AD%EC%96%91%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "태안읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4482525000:변기막힘",
+"live_http": null,
+"management_id": "LP0000908",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 태안군 태안읍",
+"service": "변기막힘",
+"sido": "충남",
+"sigungu": "태안군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%ED%83%9C%EC%95%88%EA%B5%B0-%ED%83%9C%EC%95%88%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "태안읍",
@@ -14357,6 +14517,6 @@
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%B6%A9%EC%A3%BC%EC%8B%9C-%EC%A3%BC%EB%8D%95%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 }
 ],
-"updated_at": "2026-12-17T05:12:47+00:00",
-"with_management_id": 658
+"updated_at": "2026-12-17T07:03:05+00:00",
+"with_management_id": 668
 }
