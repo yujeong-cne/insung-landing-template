@@ -1,7 +1,7 @@
 {
-"commit": "50341bb708a562357ccea0542a1f537d9dfb9233",
+"commit": "181ee1a46a258d9261f9a3d77b5fe33b0fe523eb",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 907,
+"count": 917,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -4903,6 +4903,22 @@
 {
 "dong": "왜관읍",
 "hero": "COLLAGE",
+"landing_key": "landing:insungclean:4785025000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0000909",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 칠곡군 왜관읍",
+"service": "싱크대막힘",
+"sido": "경북",
+"sigungu": "칠곡군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%B9%A0%EA%B3%A1%EA%B5%B0-%EC%99%9C%EA%B4%80%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "왜관읍",
+"hero": "COLLAGE",
 "landing_key": "landing:insungclean:4785025000:하수구막힘",
 "live_http": null,
 "management_id": "LP0000862",
@@ -4915,6 +4931,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%B9%A0%EA%B3%A1%EA%B5%B0-%EC%99%9C%EA%B4%80%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "북구 흥해읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4711325000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0000910",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 포항시 북구 흥해읍",
+"service": "싱크대막힘",
+"sido": "경북",
+"sigungu": "포항시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%ED%8F%AC%ED%95%AD%EC%8B%9C-%EB%B6%81%EA%B5%AC-%ED%9D%A5%ED%95%B4%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "도산동",
@@ -11990,6 +12022,22 @@
 },
 {
 "dong": "학성동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:3111051000:누수탐지",
+"live_http": null,
+"management_id": "LP0000911",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "울산 중구 학성동",
+"service": "누수탐지",
+"sido": "울산",
+"sigungu": "중구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EC%A4%91%EA%B5%AC-%ED%95%99%EC%84%B1%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "학성동",
 "hero": "",
 "landing_key": "landing:insungclean:3111051000:집수정청소",
 "live_http": 200,
@@ -12613,6 +12661,22 @@
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EB%B3%B4%EC%84%B1%EA%B5%B0-%EB%B3%B4%EC%84%B1%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "보성읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4678025000:하수구막힘",
+"live_http": null,
+"management_id": "LP0000912",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 보성군 보성읍",
+"service": "하수구막힘",
+"sido": "전남",
+"sigungu": "보성군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EB%B3%B4%EC%84%B1%EA%B5%B0-%EB%B3%B4%EC%84%B1%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "승주읍",
 "hero": "",
 "landing_key": "landing:insungclean:4615025000:변기막힘",
@@ -12693,6 +12757,22 @@
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%98%81%EA%B4%91%EA%B5%B0-%EC%98%81%EA%B4%91%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "영광읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4687025000:하수구막힘",
+"live_http": null,
+"management_id": "LP0000913",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 영광군 영광읍",
+"service": "하수구막힘",
+"sido": "전남",
+"sigungu": "영광군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%98%81%EA%B4%91%EA%B5%B0-%EC%98%81%EA%B4%91%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "영암읍",
 "hero": "",
 "landing_key": "landing:insungclean:4683025000:하수구막힘",
@@ -12739,6 +12819,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%99%84%EB%8F%84%EA%B5%B0-%EC%99%84%EB%8F%84%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "장성읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4688025000:하수구막힘",
+"live_http": null,
+"management_id": "LP0000914",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 장성군 장성읍",
+"service": "하수구막힘",
+"sido": "전남",
+"sigungu": "장성군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%9E%A5%EC%84%B1%EA%B5%B0-%EC%9E%A5%EC%84%B1%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "장흥읍",
@@ -12995,6 +13091,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EB%82%A8%EC%9B%90%EC%8B%9C-%EC%9A%B4%EB%B4%89%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "운봉읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:5219025000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0000915",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 남원시 운봉읍",
+"service": "싱크대막힘",
+"sido": "전북",
+"sigungu": "남원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EB%82%A8%EC%9B%90%EC%8B%9C-%EC%9A%B4%EB%B4%89%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "운봉읍",
@@ -13315,6 +13427,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%9C%EC%A3%BC-%EC%A0%9C%EC%A3%BC%EC%8B%9C-%ED%95%9C%EB%A6%BC%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "두마면",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4425031000:누수탐지",
+"live_http": null,
+"management_id": "LP0000916",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 계룡시 두마면",
+"service": "누수탐지",
+"sido": "충남",
+"sigungu": "계룡시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EA%B3%84%EB%A3%A1%EC%8B%9C-%EB%91%90%EB%A7%88%EB%A9%B4-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "두마면",
@@ -14022,6 +14150,22 @@
 },
 {
 "dong": "괴산읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4376025000:변기막힘",
+"live_http": null,
+"management_id": "LP0000917",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 괴산군 괴산읍",
+"service": "변기막힘",
+"sido": "충북",
+"sigungu": "괴산군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EA%B4%B4%EC%82%B0%EA%B5%B0-%EA%B4%B4%EC%82%B0%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "괴산읍",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4376025000:싱크대막힘",
 "live_http": 200,
@@ -14131,6 +14275,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EB%B3%B4%EC%9D%80%EA%B5%B0-%EB%B3%B4%EC%9D%80%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "보은읍",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4372025000:변기막힘",
+"live_http": null,
+"management_id": "LP0000918",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 보은군 보은읍",
+"service": "변기막힘",
+"sido": "충북",
+"sigungu": "보은군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EB%B3%B4%EC%9D%80%EA%B5%B0-%EB%B3%B4%EC%9D%80%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "보은읍",
@@ -14517,6 +14677,6 @@
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%B6%A9%EC%A3%BC%EC%8B%9C-%EC%A3%BC%EB%8D%95%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 }
 ],
-"updated_at": "2026-12-17T07:03:05+00:00",
-"with_management_id": 668
+"updated_at": "2026-12-17T08:48:44+00:00",
+"with_management_id": 678
 }
