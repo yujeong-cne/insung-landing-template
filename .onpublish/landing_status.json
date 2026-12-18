@@ -1,7 +1,7 @@
 {
-"commit": "5d67147f462f41f1d2fa55c9f5e76687918b815b",
+"commit": "78b8392f9bd3e83fa91cc25b314bd77c93126813",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1027,
+"count": 1037,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -4727,6 +4727,22 @@
 {
 "dong": "문경읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4728025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001029",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 문경시 문경읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "문경시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EB%AC%B8%EA%B2%BD%EC%8B%9C-%EB%AC%B8%EA%B2%BD%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "문경읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4728025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000970",
@@ -4771,6 +4787,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EB%AC%B8%EA%B2%BD%EC%8B%9C-%EB%AC%B8%EA%B2%BD%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "봉화읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4792025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001030",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 봉화군 봉화읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "봉화군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EB%B4%89%ED%99%94%EA%B5%B0-%EB%B4%89%ED%99%94%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "봉화읍",
@@ -4819,6 +4851,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EB%B4%89%ED%99%94%EA%B5%B0-%EB%B4%89%ED%99%94%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "함창읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4725025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001031",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 상주시 함창읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "상주시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%83%81%EC%A3%BC%EC%8B%9C-%ED%95%A8%EC%B0%BD%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "함창읍",
@@ -4871,6 +4919,22 @@
 {
 "dong": "성주읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4784025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001032",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 성주군 성주읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "성주군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%84%B1%EC%A3%BC%EA%B5%B0-%EC%84%B1%EC%A3%BC%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "성주읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4784025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000971",
@@ -4915,6 +4979,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%84%B1%EC%A3%BC%EA%B5%B0-%EC%84%B1%EC%A3%BC%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "풍산읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4717025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001033",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 안동시 풍산읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "안동시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%95%88%EB%8F%99%EC%8B%9C-%ED%92%8D%EC%82%B0%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "풍산읍",
@@ -4967,6 +5047,22 @@
 {
 "dong": "영덕읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4777025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001034",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 영덕군 영덕읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "영덕군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%81%EB%8D%95%EA%B5%B0-%EC%98%81%EB%8D%95%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "영덕읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4777025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000972",
@@ -5015,6 +5111,22 @@
 {
 "dong": "영양읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4776025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001035",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 영양군 영양읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "영양군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%81%EC%96%91%EA%B5%B0-%EC%98%81%EC%96%91%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "영양읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4776025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000973",
@@ -5059,6 +5171,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%81%EC%96%91%EA%B5%B0-%EC%98%81%EC%96%91%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "풍기읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4721025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001036",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 영주시 풍기읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "영주시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%81%EC%A3%BC%EC%8B%9C-%ED%92%8D%EA%B8%B0%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "풍기읍",
@@ -5127,6 +5255,22 @@
 {
 "dong": "금호읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4723025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001037",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 영천시 금호읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "영천시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%81%EC%B2%9C%EC%8B%9C-%EA%B8%88%ED%98%B8%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "금호읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4723025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000975",
@@ -5171,6 +5315,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%81%EC%B2%9C%EC%8B%9C-%EA%B8%88%ED%98%B8%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "예천읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4790025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001038",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 예천군 예천읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "예천군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EC%98%88%EC%B2%9C%EA%B5%B0-%EC%98%88%EC%B2%9C%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "예천읍",
@@ -16438,7 +16598,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-18T12:25:18+00:00",
+"at": "2026-12-18T14:15:24+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -16492,7 +16652,7 @@
 "누수탐지": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 45,
+"remaining": 35,
 "remaining_dong": 0
 },
 "맨홀막힘": {
@@ -16527,6 +16687,6 @@
 }
 }
 },
-"updated_at": "2026-12-18T12:25:18+00:00",
-"with_management_id": 788
+"updated_at": "2026-12-18T14:15:24+00:00",
+"with_management_id": 798
 }
