@@ -1,7 +1,7 @@
 {
-"commit": "14479e73d7770b02c733f63f5683ddb93cddd680",
+"commit": "1ca671d35876d258d6967bc944b0293885e08c79",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1067,
+"count": 1077,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -11509,6 +11509,22 @@
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B0%95%EC%84%9C%EA%B5%AC-%EC%97%BC%EC%B0%BD%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "염창동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:1150051000:집수정청소",
+"live_http": null,
+"management_id": "LP0001069",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "서울 강서구 염창동",
+"service": "집수정청소",
+"sido": "서울",
+"sigungu": "강서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B0%95%EC%84%9C%EA%B5%AC-%EC%97%BC%EC%B0%BD%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "보라매동",
 "hero": "",
 "landing_key": "landing:insungclean:1162052500:누수탐지",
@@ -11603,6 +11619,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B4%91%EC%A7%84%EA%B5%AC-%ED%99%94%EC%96%91%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "화양동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:1121571000:집수정청소",
+"live_http": null,
+"management_id": "LP0001070",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "서울 광진구 화양동",
+"service": "집수정청소",
+"sido": "서울",
+"sigungu": "광진구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B4%91%EC%A7%84%EA%B5%AC-%ED%99%94%EC%96%91%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "신도림동",
@@ -11715,6 +11747,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B8%88%EC%B2%9C%EA%B5%AC-%EA%B0%80%EC%82%B0%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "가산동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:1154551000:집수정청소",
+"live_http": null,
+"management_id": "LP0001071",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "서울 금천구 가산동",
+"service": "집수정청소",
+"sido": "서울",
+"sigungu": "금천구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B8%88%EC%B2%9C%EA%B5%AC-%EA%B0%80%EC%82%B0%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "공릉동",
@@ -11875,6 +11923,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B4%89%EA%B5%AC-%EC%B0%BD%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "창동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:1132010700:집수정청소",
+"live_http": null,
+"management_id": "LP0001072",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "서울 도봉구 창동",
+"service": "집수정청소",
+"sido": "서울",
+"sigungu": "도봉구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B4%89%EA%B5%AC-%EC%B0%BD%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "답십리동",
@@ -12051,6 +12115,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%95%84%ED%98%84%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "아현동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:1144055500:집수정청소",
+"live_http": null,
+"management_id": "LP0001073",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "서울 마포구 아현동",
+"service": "집수정청소",
+"sido": "서울",
+"sigungu": "마포구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%95%84%ED%98%84%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "남가좌동",
@@ -14215,6 +14295,22 @@
 {
 "dong": "장흥읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4680025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001074",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 장흥군 장흥읍",
+"service": "누수탐지",
+"sido": "전남",
+"sigungu": "장흥군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%9E%A5%ED%9D%A5%EA%B5%B0-%EC%9E%A5%ED%9D%A5%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "장흥읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4680025000:변기막힘",
 "live_http": null,
 "management_id": "LP0001001",
@@ -14263,6 +14359,22 @@
 {
 "dong": "진도읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4690025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001075",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 진도군 진도읍",
+"service": "누수탐지",
+"sido": "전남",
+"sigungu": "진도군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%A7%84%EB%8F%84%EA%B5%B0-%EC%A7%84%EB%8F%84%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "진도읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4690025000:변기막힘",
 "live_http": null,
 "management_id": "LP0001014",
@@ -14307,6 +14419,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%EC%A7%84%EB%8F%84%EA%B5%B0-%EC%A7%84%EB%8F%84%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "함평읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4686025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001076",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 함평군 함평읍",
+"service": "누수탐지",
+"sido": "전남",
+"sigungu": "함평군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%ED%95%A8%ED%8F%89%EA%B5%B0-%ED%95%A8%ED%8F%89%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "함평읍",
@@ -14359,6 +14487,22 @@
 {
 "dong": "해남읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4682025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001077",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 해남군 해남읍",
+"service": "누수탐지",
+"sido": "전남",
+"sigungu": "해남군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%ED%95%B4%EB%82%A8%EA%B5%B0-%ED%95%B4%EB%82%A8%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "해남읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4682025000:변기막힘",
 "live_http": null,
 "management_id": "LP0001015",
@@ -14403,6 +14547,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%ED%95%B4%EB%82%A8%EA%B5%B0-%ED%95%B4%EB%82%A8%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "화순읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4679025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001078",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전남 화순군 화순읍",
+"service": "누수탐지",
+"sido": "전남",
+"sigungu": "화순군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%82%A8-%ED%99%94%EC%88%9C%EA%B5%B0-%ED%99%94%EC%88%9C%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "화순읍",
@@ -17078,7 +17238,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-18T20:47:39+00:00",
+"at": "2026-12-18T22:56:59+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -17112,6 +17272,12 @@
 "why": "쓸 수 있는 콜라주 0장(< 10) — 일반 원본 사진으로 계속 발행 중"
 },
 {
+"need": "PLAN",
+"service": "누수탐지",
+"to": "LandingBuilder",
+"why": "미발행 계획 지역 없음"
+},
+{
 "need": "COLLAGE",
 "service": "누수탐지",
 "to": "PhotoStudio",
@@ -17132,7 +17298,7 @@
 "누수탐지": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 5,
+"remaining": 0,
 "remaining_dong": 0
 },
 "맨홀막힘": {
@@ -17154,9 +17320,9 @@
 "remaining_dong": 0
 },
 "집수정청소": {
-"collages_ready": 51,
+"collages_ready": 41,
 "collages_unseen": 0,
-"remaining": 188,
+"remaining": 183,
 "remaining_dong": 0
 },
 "하수구막힘": {
@@ -17167,6 +17333,6 @@
 }
 }
 },
-"updated_at": "2026-12-18T20:47:39+00:00",
-"with_management_id": 828
+"updated_at": "2026-12-18T22:56:59+00:00",
+"with_management_id": 838
 }
