@@ -1,7 +1,7 @@
 {
-"commit": "dfa7b8a591d77ad091a28c0155edc87dccc090e6",
+"commit": "5d67147f462f41f1d2fa55c9f5e76687918b815b",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1017,
+"count": 1027,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -3990,6 +3990,22 @@
 },
 {
 "dong": "마산합포구 구산면",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4812531000:누수탐지",
+"live_http": null,
+"management_id": "LP0001019",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 창원시 마산합포구 구산면",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "창원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC-%EA%B5%AC%EC%82%B0%EB%A9%B4-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "마산합포구 구산면",
 "hero": "",
 "landing_key": "landing:insungclean:4812531000:변기막힘",
 "live_http": 200,
@@ -4035,6 +4051,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC-%EA%B5%AC%EC%82%B0%EB%A9%B4-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "마산회원구 내서읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4812725000:누수탐지",
+"live_http": null,
+"management_id": "LP0001020",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 창원시 마산회원구 내서읍",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "창원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EB%A7%88%EC%82%B0%ED%9A%8C%EC%9B%90%EA%B5%AC-%EB%82%B4%EC%84%9C%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "마산회원구 내서읍",
@@ -4086,6 +4118,22 @@
 },
 {
 "dong": "의창구 동읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4812125000:누수탐지",
+"live_http": null,
+"management_id": "LP0001021",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 창원시 의창구 동읍",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "창원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EC%9D%98%EC%B0%BD%EA%B5%AC-%EB%8F%99%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "의창구 동읍",
 "hero": "",
 "landing_key": "landing:insungclean:4812125000:하수구막힘",
 "live_http": 200,
@@ -4099,6 +4147,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EC%9D%98%EC%B0%BD%EA%B5%AC-%EB%8F%99%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "진해구 충무동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4812953000:누수탐지",
+"live_http": null,
+"management_id": "LP0001022",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 창원시 진해구 충무동",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "창원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EC%A7%84%ED%95%B4%EA%B5%AC-%EC%B6%A9%EB%AC%B4%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "진해구 충무동",
@@ -4147,6 +4211,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EC%A7%84%ED%95%B4%EA%B5%AC-%EC%B6%A9%EB%AC%B4%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "산양읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4822025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001023",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 통영시 산양읍",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "통영시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%ED%86%B5%EC%98%81%EC%8B%9C-%EC%82%B0%EC%96%91%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "산양읍",
@@ -4247,6 +4327,22 @@
 {
 "dong": "가야읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4873025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001024",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 함안군 가야읍",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "함안군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%95%88%EA%B5%B0-%EA%B0%80%EC%95%BC%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "가야읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4873025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000965",
@@ -4291,6 +4387,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%95%88%EA%B5%B0-%EA%B0%80%EC%95%BC%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "함양읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4887025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001025",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경남 함양군 함양읍",
+"service": "누수탐지",
+"sido": "경남",
+"sigungu": "함양군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%96%91%EA%B5%B0-%ED%95%A8%EC%96%91%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "함양읍",
@@ -4422,6 +4534,22 @@
 },
 {
 "dong": "감포읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4713025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001026",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 경주시 감포읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "경주시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EA%B2%BD%EC%A3%BC%EC%8B%9C-%EA%B0%90%ED%8F%AC%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "감포읍",
 "hero": "",
 "landing_key": "landing:insungclean:4713025000:집수정청소",
 "live_http": 200,
@@ -4451,6 +4579,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EA%B2%BD%EC%A3%BC%EC%8B%9C-%EA%B0%90%ED%8F%AC%EC%9D%8D-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "대가야읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4783025300:누수탐지",
+"live_http": null,
+"management_id": "LP0001027",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 고령군 대가야읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "고령군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EA%B3%A0%EB%A0%B9%EA%B5%B0-%EB%8C%80%EA%B0%80%EC%95%BC%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "대가야읍",
@@ -4515,6 +4659,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EA%B5%AC%EB%AF%B8%EC%8B%9C-%EC%84%A0%EC%82%B0%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "아포읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4715025000:누수탐지",
+"live_http": null,
+"management_id": "LP0001028",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 김천시 아포읍",
+"service": "누수탐지",
+"sido": "경북",
+"sigungu": "김천시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%EA%B9%80%EC%B2%9C%EC%8B%9C-%EC%95%84%ED%8F%AC%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
 "dong": "아포읍",
@@ -16278,7 +16438,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-18T07:07:03+00:00",
+"at": "2026-12-18T12:25:18+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -16332,7 +16492,7 @@
 "누수탐지": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 56,
+"remaining": 45,
 "remaining_dong": 0
 },
 "맨홀막힘": {
@@ -16367,6 +16527,6 @@
 }
 }
 },
-"updated_at": "2026-12-18T07:07:03+00:00",
-"with_management_id": 778
+"updated_at": "2026-12-18T12:25:18+00:00",
+"with_management_id": 788
 }
