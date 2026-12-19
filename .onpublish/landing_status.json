@@ -1,7 +1,7 @@
 {
-"commit": "4453130f58483e387ea368b436172dfd12713fcc",
+"commit": "1db9e47695a3c450bd10e2b0b83dd376152880cf",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1147,
+"count": 1157,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -11158,6 +11158,22 @@
 },
 {
 "dong": "강동동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2644053000:집수정청소",
+"live_http": null,
+"management_id": "LP0001149",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 강서구 강동동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "강서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EA%B0%95%EC%84%9C%EA%B5%AC-%EA%B0%95%EB%8F%99%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "강동동",
 "hero": "",
 "landing_key": "landing:insungclean:2644053000:하수구막힘",
 "live_http": 200,
@@ -11222,6 +11238,22 @@
 },
 {
 "dong": "서동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2641011000:집수정청소",
+"live_http": null,
+"management_id": "LP0001150",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 금정구 서동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "금정구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EA%B8%88%EC%A0%95%EA%B5%AC-%EC%84%9C%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "서동",
 "hero": "",
 "landing_key": "landing:insungclean:2641011000:하수구막힘",
 "live_http": 200,
@@ -11283,6 +11315,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EA%B8%B0%EC%9E%A5%EA%B5%B0-%EA%B8%B0%EC%9E%A5%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "기장읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2671025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001151",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 기장군 기장읍",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "기장군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EA%B8%B0%EC%9E%A5%EA%B5%B0-%EA%B8%B0%EC%9E%A5%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "기장읍",
@@ -11415,6 +11463,22 @@
 {
 "dong": "초량동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2617010100:집수정청소",
+"live_http": null,
+"management_id": "LP0001152",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 동구 초량동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "동구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EB%8F%99%EA%B5%AC-%EC%B4%88%EB%9F%89%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "초량동",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:2617010100:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000585",
@@ -11463,6 +11527,22 @@
 {
 "dong": "수민동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2626051000:집수정청소",
+"live_http": null,
+"management_id": "LP0001153",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 동래구 수민동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "동래구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EB%8F%99%EB%9E%98%EA%B5%AC-%EC%88%98%EB%AF%BC%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "수민동",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:2626051000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000587",
@@ -11491,6 +11571,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC-%EB%B6%80%EC%A0%84%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "부전동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2623010300:집수정청소",
+"live_http": null,
+"management_id": "LP0001154",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 부산진구 부전동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "부산진구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC-%EB%B6%80%EC%A0%84%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "구포동",
@@ -14325,6 +14421,38 @@
 "url": "https://service.insungclean.com/pages/%EC%9D%B8%EC%B2%9C-%EB%B6%80%ED%8F%89%EA%B5%AC-%EB%B6%80%ED%8F%89%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "부평동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2823710100:집수정청소",
+"live_http": null,
+"management_id": "LP0001155",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "인천 부평구 부평동",
+"service": "집수정청소",
+"sido": "인천",
+"sigungu": "부평구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9D%B8%EC%B2%9C-%EB%B6%80%ED%8F%89%EA%B5%AC-%EB%B6%80%ED%8F%89%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "검암경서동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2826051500:집수정청소",
+"live_http": null,
+"management_id": "LP0001156",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "인천 서구 검암경서동",
+"service": "집수정청소",
+"sido": "인천",
+"sigungu": "서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9D%B8%EC%B2%9C-%EC%84%9C%EA%B5%AC-%EA%B2%80%EC%95%94%EA%B2%BD%EC%84%9C%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "옥련동",
 "hero": "",
 "landing_key": "landing:insungclean:2818510100:집수정청소",
@@ -14407,6 +14535,22 @@
 {
 "dong": "북도면",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2872031000:집수정청소",
+"live_http": null,
+"management_id": "LP0001157",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "인천 옹진군 북도면",
+"service": "집수정청소",
+"sido": "인천",
+"sigungu": "옹진군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9D%B8%EC%B2%9C-%EC%98%B9%EC%A7%84%EA%B5%B0-%EB%B6%81%EB%8F%84%EB%A9%B4-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "북도면",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:2872031000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000714",
@@ -14467,6 +14611,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%9D%B8%EC%B2%9C-%EC%A4%91%EA%B5%AC-%EC%97%B0%EC%95%88%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "연안동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2811052000:집수정청소",
+"live_http": null,
+"management_id": "LP0001158",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "인천 중구 연안동",
+"service": "집수정청소",
+"sido": "인천",
+"sigungu": "중구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9D%B8%EC%B2%9C-%EC%A4%91%EA%B5%AC-%EC%97%B0%EC%95%88%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "연안동",
@@ -18358,7 +18518,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-19T20:42:21+00:00",
+"at": "2026-12-19T22:57:09+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -18454,7 +18614,7 @@
 "집수정청소": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 136,
+"remaining": 126,
 "remaining_dong": 0
 },
 "하수구막힘": {
@@ -18465,6 +18625,6 @@
 }
 }
 },
-"updated_at": "2026-12-19T20:42:21+00:00",
-"with_management_id": 908
+"updated_at": "2026-12-19T22:57:09+00:00",
+"with_management_id": 918
 }
