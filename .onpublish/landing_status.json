@@ -1,7 +1,7 @@
 {
-"commit": "1db9e47695a3c450bd10e2b0b83dd376152880cf",
+"commit": "e0749cb47a0fa6470b8cf208a617dde8009c2ba4",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1157,
+"count": 1167,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -2503,6 +2503,22 @@
 {
 "dong": "분당구 분당동",
 "hero": "COLLAGE",
+"landing_key": "landing:insungclean:4113551000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001159",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 성남시 분당구 분당동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "성남시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%84%B1%EB%82%A8%EC%8B%9C-%EB%B6%84%EB%8B%B9%EA%B5%AC-%EB%B6%84%EB%8B%B9%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "분당구 분당동",
+"hero": "COLLAGE",
 "landing_key": "landing:insungclean:4113551000:집수정청소",
 "live_http": null,
 "management_id": "LP0001111",
@@ -2531,6 +2547,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%84%B1%EB%82%A8%EC%8B%9C-%EB%B6%84%EB%8B%B9%EA%B5%AC-%EB%B6%84%EB%8B%B9%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "수정구 단대동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4113159000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001160",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 성남시 수정구 단대동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "성남시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%84%B1%EB%82%A8%EC%8B%9C-%EC%88%98%EC%A0%95%EA%B5%AC-%EB%8B%A8%EB%8C%80%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "수정구 단대동",
@@ -11605,6 +11637,22 @@
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EB%B6%81%EA%B5%AC-%EA%B5%AC%ED%8F%AC%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
+"dong": "구포동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2632010500:집수정청소",
+"live_http": null,
+"management_id": "LP0001161",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 북구 구포동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "북구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EB%B6%81%EA%B5%AC-%EA%B5%AC%ED%8F%AC%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "삼락동",
 "hero": "COLLAGE",
 "landing_key": "landing:insungclean:2653058000:누수탐지",
@@ -11655,6 +11703,22 @@
 {
 "dong": "삼락동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2653058000:집수정청소",
+"live_http": null,
+"management_id": "LP0001162",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 사상구 삼락동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "사상구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%82%AC%EC%83%81%EA%B5%AC-%EC%82%BC%EB%9D%BD%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "삼락동",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:2653058000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000840",
@@ -11683,6 +11747,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%82%AC%ED%95%98%EA%B5%AC-%EA%B4%B4%EC%A0%95%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "괴정동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2638010100:집수정청소",
+"live_http": null,
+"management_id": "LP0001163",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 사하구 괴정동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "사하구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%82%AC%ED%95%98%EA%B5%AC-%EA%B4%B4%EC%A0%95%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "부민동",
@@ -11731,6 +11811,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%84%9C%EA%B5%AC-%EB%B6%80%EB%AF%BC%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "부민동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2614059000:집수정청소",
+"live_http": null,
+"management_id": "LP0001164",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 서구 부민동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%84%9C%EA%B5%AC-%EB%B6%80%EB%AF%BC%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "부민동",
@@ -11798,6 +11894,22 @@
 },
 {
 "dong": "남천동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2650010500:집수정청소",
+"live_http": null,
+"management_id": "LP0001165",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 수영구 남천동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "수영구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%88%98%EC%98%81%EA%B5%AC-%EB%82%A8%EC%B2%9C%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "남천동",
 "hero": "",
 "landing_key": "landing:insungclean:2650010500:하수구막힘",
 "live_http": 200,
@@ -11859,6 +11971,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%97%B0%EC%A0%9C%EA%B5%AC-%EA%B1%B0%EC%A0%9C%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "거제동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2647010100:집수정청소",
+"live_http": null,
+"management_id": "LP0001166",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 연제구 거제동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "연제구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%97%B0%EC%A0%9C%EA%B5%AC-%EA%B1%B0%EC%A0%9C%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "거제동",
@@ -11927,6 +12055,22 @@
 {
 "dong": "남항동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2620053000:집수정청소",
+"live_http": null,
+"management_id": "LP0001167",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 영도구 남항동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "영도구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%98%81%EB%8F%84%EA%B5%AC-%EB%82%A8%ED%95%AD%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "남항동",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:2620053000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000600",
@@ -11987,6 +12131,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%A4%91%EA%B5%AC-%EC%A4%91%EC%95%99%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "중앙동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2611051000:집수정청소",
+"live_http": null,
+"management_id": "LP0001168",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 중구 중앙동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "중구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%A4%91%EA%B5%AC-%EC%A4%91%EC%95%99%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "중앙동",
@@ -18518,7 +18678,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-19T22:57:09+00:00",
+"at": "2026-12-20T02:12:41+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -18573,7 +18733,7 @@
 "need": "COLLAGE",
 "service": "맨홀막힘",
 "to": "PhotoStudio",
-"why": "쓸 수 있는 콜라주 9장(< 10) — 일반 원본 사진으로 계속 발행 중"
+"why": "쓸 수 있는 콜라주 5장(< 10) — 일반 원본 사진으로 계속 발행 중"
 }
 ],
 "main": [
@@ -18594,9 +18754,9 @@
 "remaining_dong": 0
 },
 "맨홀막힘": {
-"collages_ready": 9,
+"collages_ready": 5,
 "collages_unseen": 0,
-"remaining": 168,
+"remaining": 166,
 "remaining_dong": 0
 },
 "변기막힘": {
@@ -18614,7 +18774,7 @@
 "집수정청소": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 126,
+"remaining": 118,
 "remaining_dong": 0
 },
 "하수구막힘": {
@@ -18625,6 +18785,6 @@
 }
 }
 },
-"updated_at": "2026-12-19T22:57:09+00:00",
-"with_management_id": 918
+"updated_at": "2026-12-20T02:12:41+00:00",
+"with_management_id": 928
 }
