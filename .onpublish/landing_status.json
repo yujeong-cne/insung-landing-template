@@ -1,7 +1,7 @@
 {
-"commit": "5639d6b1c4aa47fec0d65011e28349f7f2db2b4d",
+"commit": "2e13f33de5d38943d95515710ac25a9492cfa50b",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1217,
+"count": 1227,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -18663,6 +18663,22 @@
 {
 "dong": "홍성읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4480025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001219",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 홍성군 홍성읍",
+"service": "집수정청소",
+"sido": "충남",
+"sigungu": "홍성군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%ED%99%8D%EC%84%B1%EA%B5%B0-%ED%99%8D%EC%84%B1%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "홍성읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4480025000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000804",
@@ -18723,6 +18739,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EA%B4%B4%EC%82%B0%EA%B5%B0-%EA%B4%B4%EC%82%B0%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "괴산읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4376025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001220",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 괴산군 괴산읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "괴산군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EA%B4%B4%EC%82%B0%EA%B5%B0-%EA%B4%B4%EC%82%B0%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "괴산읍",
@@ -18791,6 +18823,22 @@
 {
 "dong": "단양읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4380025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001221",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 단양군 단양읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "단양군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EB%8B%A8%EC%96%91%EA%B5%B0-%EB%8B%A8%EC%96%91%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "단양읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4380025000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000848",
@@ -18851,6 +18899,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EB%B3%B4%EC%9D%80%EA%B5%B0-%EB%B3%B4%EC%9D%80%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "보은읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4372025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001222",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 보은군 보은읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "보은군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EB%B3%B4%EC%9D%80%EA%B5%B0-%EB%B3%B4%EC%9D%80%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "보은읍",
@@ -18999,6 +19063,22 @@
 {
 "dong": "옥천읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4373025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001223",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 옥천군 옥천읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "옥천군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%98%A5%EC%B2%9C%EA%B5%B0-%EC%98%A5%EC%B2%9C%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "옥천읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4373025000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000818",
@@ -19059,6 +19139,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%9D%8C%EC%84%B1%EA%B5%B0-%EC%9D%8C%EC%84%B1%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "음성읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4377025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001224",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 음성군 음성읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "음성군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%9D%8C%EC%84%B1%EA%B5%B0-%EC%9D%8C%EC%84%B1%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "음성읍",
@@ -19127,6 +19223,22 @@
 {
 "dong": "봉양읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4315025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001225",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 제천시 봉양읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "제천시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%A0%9C%EC%B2%9C%EC%8B%9C-%EB%B4%89%EC%96%91%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "봉양읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4315025000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000823",
@@ -19187,6 +19299,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%A6%9D%ED%8F%89%EA%B5%B0-%EC%A6%9D%ED%8F%89%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "증평읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4374525000:집수정청소",
+"live_http": null,
+"management_id": "LP0001226",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 증평군 증평읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "증평군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%A6%9D%ED%8F%89%EA%B5%B0-%EC%A6%9D%ED%8F%89%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "증평읍",
@@ -19254,6 +19382,22 @@
 },
 {
 "dong": "진천읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4375025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001227",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 진천군 진천읍",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "진천군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%A7%84%EC%B2%9C%EA%B5%B0-%EC%A7%84%EC%B2%9C%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "진천읍",
 "hero": "",
 "landing_key": "landing:insungclean:4375025000:하수구막힘",
 "live_http": 200,
@@ -19299,6 +19443,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%B2%AD%EC%A3%BC%EC%8B%9C-%EC%83%81%EB%8B%B9%EA%B5%AC-%EB%82%AD%EC%84%B1%EB%A9%B4-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "상당구 낭성면",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4311131000:집수정청소",
+"live_http": null,
+"management_id": "LP0001228",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충북 청주시 상당구 낭성면",
+"service": "집수정청소",
+"sido": "충북",
+"sigungu": "청주시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%B6%81-%EC%B2%AD%EC%A3%BC%EC%8B%9C-%EC%83%81%EB%8B%B9%EA%B5%AC-%EB%82%AD%EC%84%B1%EB%A9%B4-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "서원구 남이면",
@@ -19478,7 +19638,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-20T19:27:54+00:00",
+"at": "2026-12-20T21:12:09+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -19574,7 +19734,7 @@
 "집수정청소": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 85,
+"remaining": 75,
 "remaining_dong": 0
 },
 "하수구막힘": {
@@ -19585,6 +19745,6 @@
 }
 }
 },
-"updated_at": "2026-12-20T19:27:54+00:00",
-"with_management_id": 978
+"updated_at": "2026-12-20T21:12:09+00:00",
+"with_management_id": 988
 }
