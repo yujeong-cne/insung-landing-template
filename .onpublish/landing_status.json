@@ -1,7 +1,7 @@
 {
-"commit": "e0749cb47a0fa6470b8cf208a617dde8009c2ba4",
+"commit": "7d3c6736fdb509ac1e334b09fb6cd077a44dcea1",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1167,
+"count": 1177,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -2598,6 +2598,22 @@
 },
 {
 "dong": "중원구 성남동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4113351000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001169",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 성남시 중원구 성남동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "성남시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%84%B1%EB%82%A8%EC%8B%9C-%EC%A4%91%EC%9B%90%EA%B5%AC-%EC%84%B1%EB%82%A8%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "중원구 성남동",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4113351000:집수정청소",
 "live_http": null,
@@ -2630,6 +2646,22 @@
 },
 {
 "dong": "권선구 평동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4111355000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001170",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 수원시 권선구 평동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "수원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%88%98%EC%9B%90%EC%8B%9C-%EA%B6%8C%EC%84%A0%EA%B5%AC-%ED%8F%89%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "권선구 평동",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4111355000:집수정청소",
 "live_http": null,
@@ -2643,6 +2675,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%88%98%EC%9B%90%EC%8B%9C-%EA%B6%8C%EC%84%A0%EA%B5%AC-%ED%8F%89%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "영통구 원천동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:4111755000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001171",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 수원시 영통구 원천동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "수원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%88%98%EC%9B%90%EC%8B%9C-%EC%98%81%ED%86%B5%EA%B5%AC-%EC%9B%90%EC%B2%9C%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "영통구 원천동",
@@ -2679,6 +2727,22 @@
 {
 "dong": "장안구 파장동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4111156000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001172",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 수원시 장안구 파장동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "수원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%88%98%EC%9B%90%EC%8B%9C-%EC%9E%A5%EC%95%88%EA%B5%AC-%ED%8C%8C%EC%9E%A5%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "장안구 파장동",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4111156000:집수정청소",
 "live_http": null,
 "management_id": "LP0001123",
@@ -2707,6 +2771,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%88%98%EC%9B%90%EC%8B%9C-%EC%9E%A5%EC%95%88%EA%B5%AC-%ED%8C%8C%EC%9E%A5%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "팔달구 매교동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4111565000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001173",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 수원시 팔달구 매교동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "수원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%88%98%EC%9B%90%EC%8B%9C-%ED%8C%94%EB%8B%AC%EA%B5%AC-%EB%A7%A4%EA%B5%90%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "팔달구 매교동",
@@ -2755,6 +2835,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%8B%9C%ED%9D%A5%EC%8B%9C-%EB%8C%80%EC%95%BC%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "대야동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4139051000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001174",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 시흥시 대야동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "시흥시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%8B%9C%ED%9D%A5%EC%8B%9C-%EB%8C%80%EC%95%BC%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "대야동",
@@ -2838,6 +2934,22 @@
 },
 {
 "dong": "단원구 와동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4127351000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001175",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 안산시 단원구 와동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "안산시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%95%88%EC%82%B0%EC%8B%9C-%EB%8B%A8%EC%9B%90%EA%B5%AC-%EC%99%80%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "단원구 와동",
 "hero": "",
 "landing_key": "landing:insungclean:4127351000:싱크대막힘",
 "live_http": 200,
@@ -2899,6 +3011,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%95%88%EC%82%B0%EC%8B%9C-%EC%83%81%EB%A1%9D%EA%B5%AC-%EC%9D%BC%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "상록구 일동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4127151000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001176",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경기 안산시 상록구 일동",
+"service": "맨홀막힘",
+"sido": "경기",
+"sigungu": "안산시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EA%B8%B0-%EC%95%88%EC%82%B0%EC%8B%9C-%EC%83%81%EB%A1%9D%EA%B5%AC-%EC%9D%BC%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "상록구 일동",
@@ -6787,6 +6915,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EA%B5%B0%EC%9C%84%EA%B5%B0-%EA%B5%B0%EC%9C%84%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "군위읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2772025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001177",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대구 군위군 군위읍",
+"service": "집수정청소",
+"sido": "대구",
+"sigungu": "군위군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EA%B5%B0%EC%9C%84%EA%B5%B0-%EA%B5%B0%EC%9C%84%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "군위읍",
@@ -12211,6 +12355,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC-%EC%9A%B0%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "우동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2635010500:집수정청소",
+"live_http": null,
+"management_id": "LP0001178",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 해운대구 우동",
+"service": "집수정청소",
+"sido": "부산",
+"sigungu": "해운대구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC-%EC%9A%B0%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "개포동",
@@ -18678,7 +18838,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-20T02:12:41+00:00",
+"at": "2026-12-20T05:07:29+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -18733,7 +18893,7 @@
 "need": "COLLAGE",
 "service": "맨홀막힘",
 "to": "PhotoStudio",
-"why": "쓸 수 있는 콜라주 5장(< 10) — 일반 원본 사진으로 계속 발행 중"
+"why": "쓸 수 있는 콜라주 0장(< 10) — 일반 원본 사진으로 계속 발행 중"
 }
 ],
 "main": [
@@ -18754,9 +18914,9 @@
 "remaining_dong": 0
 },
 "맨홀막힘": {
-"collages_ready": 5,
+"collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 166,
+"remaining": 158,
 "remaining_dong": 0
 },
 "변기막힘": {
@@ -18774,7 +18934,7 @@
 "집수정청소": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 118,
+"remaining": 116,
 "remaining_dong": 0
 },
 "하수구막힘": {
@@ -18785,6 +18945,6 @@
 }
 }
 },
-"updated_at": "2026-12-20T02:12:41+00:00",
-"with_management_id": 928
+"updated_at": "2026-12-20T05:07:29+00:00",
+"with_management_id": 938
 }
