@@ -1,7 +1,7 @@
 {
-"commit": "307d84c6aac091e29c06972763520111465c62db",
+"commit": "7988c5f3409cd24cfef31f35616c3316f04e6e4f",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1197,
+"count": 1207,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -6805,6 +6805,22 @@
 "url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EA%B4%91%EC%82%B0%EA%B5%AC-%EB%8F%84%EC%82%B0%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "도산동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2920054000:집수정청소",
+"live_http": null,
+"management_id": "LP0001199",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "광주 광산구 도산동",
+"service": "집수정청소",
+"sido": "광주",
+"sigungu": "광산구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EA%B4%91%EC%82%B0%EA%B5%AC-%EB%8F%84%EC%82%B0%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "양림동",
 "hero": "",
 "landing_key": "landing:insungclean:2915551000:누수탐지",
@@ -6835,6 +6851,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EB%82%A8%EA%B5%AC-%EC%96%91%EB%A6%BC%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "양림동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2915551000:집수정청소",
+"live_http": null,
+"management_id": "LP0001200",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "광주 남구 양림동",
+"service": "집수정청소",
+"sido": "광주",
+"sigungu": "남구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EB%82%A8%EA%B5%AC-%EC%96%91%EB%A6%BC%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "양림동",
@@ -6899,6 +6931,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EB%8F%99%EA%B5%AC-%EC%B6%A9%EC%9E%A5%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "충장동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2911052500:집수정청소",
+"live_http": null,
+"management_id": "LP0001201",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "광주 동구 충장동",
+"service": "집수정청소",
+"sido": "광주",
+"sigungu": "동구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B4%91%EC%A3%BC-%EB%8F%99%EA%B5%AC-%EC%B6%A9%EC%9E%A5%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "충장동",
@@ -14613,6 +14661,22 @@
 "url": "https://service.insungclean.com/pages/%EC%84%B8%EC%A2%85-%EC%84%B8%EC%A2%85%EC%8B%9C-%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "조치원읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:3611025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001202",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "세종 세종시 조치원읍",
+"service": "집수정청소",
+"sido": "세종",
+"sigungu": "세종시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%B8%EC%A2%85-%EC%84%B8%EC%A2%85%EC%8B%9C-%EC%A1%B0%EC%B9%98%EC%9B%90%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "신정동",
 "hero": "",
 "landing_key": "landing:insungclean:3114010400:맨홀막힘",
@@ -14661,6 +14725,22 @@
 "url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%82%A8%EA%B5%AC-%EC%8B%A0%EC%A0%95%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "신정동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:3114010400:집수정청소",
+"live_http": null,
+"management_id": "LP0001203",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "울산 남구 신정동",
+"service": "집수정청소",
+"sido": "울산",
+"sigungu": "남구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%82%A8%EA%B5%AC-%EC%8B%A0%EC%A0%95%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "방어동",
 "hero": "",
 "landing_key": "landing:insungclean:3117051000:누수탐지",
@@ -14691,6 +14771,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%8F%99%EA%B5%AC-%EB%B0%A9%EC%96%B4%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "방어동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:3117051000:집수정청소",
+"live_http": null,
+"management_id": "LP0001204",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "울산 동구 방어동",
+"service": "집수정청소",
+"sido": "울산",
+"sigungu": "동구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%8F%99%EA%B5%AC-%EB%B0%A9%EC%96%B4%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "방어동",
@@ -14725,6 +14821,22 @@
 "url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%B6%81%EA%B5%AC-%EA%B0%95%EB%8F%99%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
 },
 {
+"dong": "강동동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:3120054000:집수정청소",
+"live_http": null,
+"management_id": "LP0001205",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "울산 북구 강동동",
+"service": "집수정청소",
+"sido": "울산",
+"sigungu": "북구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EB%B6%81%EA%B5%AC-%EA%B0%95%EB%8F%99%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
 "dong": "온산읍",
 "hero": "",
 "landing_key": "landing:insungclean:3171025000:맨홀막힘",
@@ -14755,6 +14867,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EC%9A%B8%EC%A3%BC%EA%B5%B0-%EC%98%A8%EC%82%B0%EC%9D%8D-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "온산읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:3171025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001206",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "울산 울주군 온산읍",
+"service": "집수정청소",
+"sido": "울산",
+"sigungu": "울주군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%9A%B8%EC%82%B0-%EC%9A%B8%EC%A3%BC%EA%B5%B0-%EC%98%A8%EC%82%B0%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "학성동",
@@ -17494,6 +17622,22 @@
 },
 {
 "dong": "두마면",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4425031000:집수정청소",
+"live_http": null,
+"management_id": "LP0001207",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 계룡시 두마면",
+"service": "집수정청소",
+"sido": "충남",
+"sigungu": "계룡시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EA%B3%84%EB%A3%A1%EC%8B%9C-%EB%91%90%EB%A7%88%EB%A9%B4-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "두마면",
 "hero": "",
 "landing_key": "landing:insungclean:4425031000:하수구막힘",
 "live_http": 200,
@@ -17571,6 +17715,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EA%B3%B5%EC%A3%BC%EC%8B%9C-%EC%9C%A0%EA%B5%AC%EC%9D%8D-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "유구읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4415025000:집수정청소",
+"live_http": null,
+"management_id": "LP0001208",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "충남 공주시 유구읍",
+"service": "집수정청소",
+"sido": "충남",
+"sigungu": "공주시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EA%B3%B5%EC%A3%BC%EC%8B%9C-%EC%9C%A0%EA%B5%AC%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
 "dong": "유구읍",
@@ -19158,7 +19318,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-20T14:56:34+00:00",
+"at": "2026-12-20T17:37:23+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -19254,7 +19414,7 @@
 "집수정청소": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 105,
+"remaining": 95,
 "remaining_dong": 0
 },
 "하수구막힘": {
@@ -19265,6 +19425,6 @@
 }
 }
 },
-"updated_at": "2026-12-20T14:56:34+00:00",
-"with_management_id": 958
+"updated_at": "2026-12-20T17:37:23+00:00",
+"with_management_id": 968
 }
