@@ -1,7 +1,7 @@
 {
-"commit": "bd86f2267909b5772ff60afa78da7b55a9e7b454",
+"commit": "38d6cf7afb39b36bf23b81435779a8820907fd07",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1327,
+"count": 1337,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -7942,6 +7942,22 @@
 },
 {
 "dong": "이천동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2720051500:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001329",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대구 남구 이천동",
+"service": "맨홀막힘",
+"sido": "대구",
+"sigungu": "남구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EB%82%A8%EA%B5%AC-%EC%9D%B4%EC%B2%9C%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "이천동",
 "hero": "",
 "landing_key": "landing:insungclean:2720051500:변기막힘",
 "live_http": 200,
@@ -8087,6 +8103,22 @@
 {
 "dong": "화원읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2771025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001330",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대구 달성군 화원읍",
+"service": "맨홀막힘",
+"sido": "대구",
+"sigungu": "달성군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EB%8B%AC%EC%84%B1%EA%B5%B0-%ED%99%94%EC%9B%90%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "화원읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:2771025000:집수정청소",
 "live_http": null,
 "management_id": "LP0001185",
@@ -8131,6 +8163,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EB%8F%99%EA%B5%AC-%EC%8B%A0%EC%95%94%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "신암동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2714010100:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001331",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대구 동구 신암동",
+"service": "맨홀막힘",
+"sido": "대구",
+"sigungu": "동구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EB%8F%99%EA%B5%AC-%EC%8B%A0%EC%95%94%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "신암동",
@@ -8214,6 +8262,22 @@
 },
 {
 "dong": "내당동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2717010100:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001332",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대구 서구 내당동",
+"service": "맨홀막힘",
+"sido": "대구",
+"sigungu": "서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EC%84%9C%EA%B5%AC-%EB%82%B4%EB%8B%B9%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "내당동",
 "hero": "",
 "landing_key": "landing:insungclean:2717010100:싱크대막힘",
 "live_http": 200,
@@ -8275,6 +8339,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EC%88%98%EC%84%B1%EA%B5%AC-%EB%B2%94%EC%96%B4%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "범어동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2726010100:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001333",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "대구 수성구 범어동",
+"service": "맨홀막힘",
+"sido": "대구",
+"sigungu": "수성구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EA%B5%AC-%EC%88%98%EC%84%B1%EA%B5%AC-%EB%B2%94%EC%96%B4%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "범어동",
@@ -13206,6 +13286,22 @@
 },
 {
 "dong": "부민동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2614059000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001334",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 서구 부민동",
+"service": "맨홀막힘",
+"sido": "부산",
+"sigungu": "서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%84%9C%EA%B5%AC-%EB%B6%80%EB%AF%BC%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "부민동",
 "hero": "COLLAGE",
 "landing_key": "landing:insungclean:2614059000:변기막힘",
 "live_http": 200,
@@ -13283,6 +13379,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%88%98%EC%98%81%EA%B5%AC-%EB%82%A8%EC%B2%9C%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "남천동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2650010500:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001335",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 수영구 남천동",
+"service": "맨홀막힘",
+"sido": "부산",
+"sigungu": "수영구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%88%98%EC%98%81%EA%B5%AC-%EB%82%A8%EC%B2%9C%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "남천동",
@@ -13366,6 +13478,22 @@
 },
 {
 "dong": "거제동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2647010100:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001336",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 연제구 거제동",
+"service": "맨홀막힘",
+"sido": "부산",
+"sigungu": "연제구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%97%B0%EC%A0%9C%EA%B5%AC-%EA%B1%B0%EC%A0%9C%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "거제동",
 "hero": "COLLAGE",
 "landing_key": "landing:insungclean:2647010100:변기막힘",
 "live_http": null,
@@ -13446,6 +13574,22 @@
 },
 {
 "dong": "남항동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2620053000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001337",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 영도구 남항동",
+"service": "맨홀막힘",
+"sido": "부산",
+"sigungu": "영도구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%98%81%EB%8F%84%EA%B5%AC-%EB%82%A8%ED%95%AD%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "남항동",
 "hero": "",
 "landing_key": "landing:insungclean:2620053000:변기막힘",
 "live_http": 200,
@@ -13523,6 +13667,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%A4%91%EA%B5%AC-%EC%A4%91%EC%95%99%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "중앙동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:2611051000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001338",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "부산 중구 중앙동",
+"service": "맨홀막힘",
+"sido": "부산",
+"sigungu": "중구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%B6%80%EC%82%B0-%EC%A4%91%EA%B5%AC-%EC%A4%91%EC%95%99%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "중앙동",
@@ -21238,7 +21398,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-22T03:30:39+00:00",
+"at": "2026-12-22T05:17:56+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -21322,7 +21482,7 @@
 "맨홀막힘": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 124,
+"remaining": 114,
 "remaining_dong": 0
 },
 "변기막힘": {
@@ -21351,6 +21511,6 @@
 }
 }
 },
-"updated_at": "2026-12-22T03:30:39+00:00",
-"with_management_id": 1088
+"updated_at": "2026-12-22T05:17:56+00:00",
+"with_management_id": 1098
 }
