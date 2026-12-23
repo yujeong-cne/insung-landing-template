@@ -1,7 +1,7 @@
 {
-"commit": "0c107955aa1b4e75892249fdc37d432800fd0a52",
+"commit": "0b7186377045a975d8c3a3e8240c2c03e1a13d36",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1407,
+"count": 1417,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -8087,6 +8087,22 @@
 {
 "dong": "남구 구룡포읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4711125000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001409",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 포항시 남구 구룡포읍",
+"service": "맨홀막힘",
+"sido": "경북",
+"sigungu": "포항시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%ED%8F%AC%ED%95%AD%EC%8B%9C-%EB%82%A8%EA%B5%AC-%EA%B5%AC%EB%A3%A1%ED%8F%AC%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "남구 구룡포읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4711125000:집수정청소",
 "live_http": null,
 "management_id": "LP0001290",
@@ -8099,6 +8115,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%ED%8F%AC%ED%95%AD%EC%8B%9C-%EB%82%A8%EA%B5%AC-%EA%B5%AC%EB%A3%A1%ED%8F%AC%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "북구 흥해읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4711325000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001410",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "경북 포항시 북구 흥해읍",
+"service": "맨홀막힘",
+"sido": "경북",
+"sigungu": "포항시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%B6%81-%ED%8F%AC%ED%95%AD%EC%8B%9C-%EB%B6%81%EA%B5%AC-%ED%9D%A5%ED%95%B4%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "북구 흥해읍",
@@ -19047,6 +19079,22 @@
 {
 "dong": "옥구읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5213025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001411",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 군산시 옥구읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "군산시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EA%B5%B0%EC%82%B0%EC%8B%9C-%EC%98%A5%EA%B5%AC%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "옥구읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:5213025000:집수정청소",
 "live_http": null,
 "management_id": "LP0001293",
@@ -19091,6 +19139,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EA%B9%80%EC%A0%9C%EC%8B%9C-%EB%A7%8C%EA%B2%BD%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "만경읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5221025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001412",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 김제시 만경읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "김제시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EA%B9%80%EC%A0%9C%EC%8B%9C-%EB%A7%8C%EA%B2%BD%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "만경읍",
@@ -19271,6 +19335,22 @@
 {
 "dong": "무주읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5273025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001413",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 무주군 무주읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "무주군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EB%AC%B4%EC%A3%BC%EA%B5%B0-%EB%AC%B4%EC%A3%BC%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "무주읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:5273025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000982",
@@ -19351,6 +19431,22 @@
 {
 "dong": "부안읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5280025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001414",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 부안군 부안읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "부안군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EB%B6%80%EC%95%88%EA%B5%B0-%EB%B6%80%EC%95%88%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "부안읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:5280025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000983",
@@ -19427,6 +19523,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EC%88%9C%EC%B0%BD%EA%B5%B0-%EC%88%9C%EC%B0%BD%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "순창읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5277025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001415",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 순창군 순창읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "순창군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EC%88%9C%EC%B0%BD%EA%B5%B0-%EC%88%9C%EC%B0%BD%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "순창읍",
@@ -19511,6 +19623,22 @@
 {
 "dong": "삼례읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5271025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001416",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 완주군 삼례읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "완주군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EC%99%84%EC%A3%BC%EA%B5%B0-%EC%82%BC%EB%A1%80%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "삼례읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:5271025000:변기막힘",
 "live_http": null,
 "management_id": "LP0000984",
@@ -19591,6 +19719,22 @@
 {
 "dong": "함열읍",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5214025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001417",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 익산시 함열읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "익산시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EC%9D%B5%EC%82%B0%EC%8B%9C-%ED%95%A8%EC%97%B4%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "함열읍",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:5214025000:집수정청소",
 "live_http": null,
 "management_id": "LP0001298",
@@ -19619,6 +19763,22 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EC%9E%84%EC%8B%A4%EA%B5%B0-%EC%9E%84%EC%8B%A4%EC%9D%8D-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80/"
+},
+{
+"dong": "임실읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5275025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001418",
+"photos": 5,
+"rank": "REGISTERED",
+"region": "전북 임실군 임실읍",
+"service": "맨홀막힘",
+"sido": "전북",
+"sigungu": "임실군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%84%EB%B6%81-%EC%9E%84%EC%8B%A4%EA%B5%B0-%EC%9E%84%EC%8B%A4%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "임실읍",
@@ -22518,7 +22678,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-23T10:53:27+00:00",
+"at": "2026-12-23T17:09:38+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -22602,7 +22762,7 @@
 "맨홀막힘": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 41,
+"remaining": 29,
 "remaining_dong": 0
 },
 "변기막힘": {
@@ -22631,6 +22791,6 @@
 }
 }
 },
-"updated_at": "2026-12-23T10:53:27+00:00",
-"with_management_id": 1168
+"updated_at": "2026-12-23T17:09:38+00:00",
+"with_management_id": 1178
 }
