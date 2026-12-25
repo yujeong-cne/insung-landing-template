@@ -1,7 +1,7 @@
 {
-"commit": "c4788312f6e2b1ef55bc328be70102ca36b4e35f",
+"commit": "b1daa7b74a27fdf2a560a8c19e962d5de4010652",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1437,
+"count": 1439,
 "host": "ONPUBLISH 실행기",
 "pages": [
 {
@@ -20486,6 +20486,22 @@
 },
 {
 "dong": "대정읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5013025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001439",
+"photos": 5,
+"rank": "",
+"region": "제주 서귀포시 대정읍",
+"service": "맨홀막힘",
+"sido": "제주",
+"sigungu": "서귀포시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%9C%EC%A3%BC-%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C-%EB%8C%80%EC%A0%95%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "대정읍",
 "hero": "",
 "landing_key": "landing:insungclean:5013025000:집수정청소",
 "live_http": 200,
@@ -20499,6 +20515,22 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%A0%9C%EC%A3%BC-%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C-%EB%8C%80%EC%A0%95%EC%9D%8D-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
+},
+{
+"dong": "한림읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:5011025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001440",
+"photos": 5,
+"rank": "",
+"region": "제주 제주시 한림읍",
+"service": "맨홀막힘",
+"sido": "제주",
+"sigungu": "제주시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%A0%9C%EC%A3%BC-%EC%A0%9C%EC%A3%BC%EC%8B%9C-%ED%95%9C%EB%A6%BC%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "한림읍",
@@ -22998,7 +23030,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-24T23:10:45+00:00",
+"at": "2026-12-25T00:03:40+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -23082,7 +23114,7 @@
 "맨홀막힘": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 3,
+"remaining": 1,
 "remaining_dong": 0
 },
 "변기막힘": {
@@ -23111,6 +23143,6 @@
 }
 }
 },
-"updated_at": "2026-12-24T23:10:45+00:00",
-"with_management_id": 1198
+"updated_at": "2026-12-25T00:03:40+00:00",
+"with_management_id": 1200
 }
