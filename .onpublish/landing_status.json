@@ -1,7 +1,7 @@
 {
-"commit": "caa492f5e116c66114e562241437fa559d3e2eb6",
+"commit": "a2227be1a59a14424413b2063838521d71b6cd9d",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1459,
+"count": 1469,
 "host": "ONPUBLISH 실행기",
 "management_id_duplicates": 0,
 "management_id_missing": 0,
@@ -5959,6 +5959,23 @@
 {
 "dong": "성산구 반송동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4812351000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001461",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "경남 창원시 성산구 반송동",
+"service": "맨홀막힘",
+"sido": "경남",
+"sigungu": "창원시",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EA%B2%BD%EB%82%A8-%EC%B0%BD%EC%9B%90%EC%8B%9C-%EC%84%B1%EC%82%B0%EA%B5%AC-%EB%B0%98%EC%86%A1%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "성산구 반송동",
+"hero": "ORIGINAL",
 "landing_key": "landing:insungclean:4812351000:변기막힘",
 "live_http": null,
 "management_id": "LP0000961",
@@ -9865,6 +9882,23 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EB%8C%80%EC%A0%84-%EB%8F%99%EA%B5%AC-%EC%A4%91%EC%95%99%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "복수동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:3017051000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001462",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "대전 서구 복수동",
+"service": "맨홀막힘",
+"sido": "대전",
+"sigungu": "서구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EB%8C%80%EC%A0%84-%EC%84%9C%EA%B5%AC-%EB%B3%B5%EC%88%98%EB%8F%99-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "복수동",
@@ -16871,6 +16905,23 @@
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC-%EC%B2%9C%EC%97%B0%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "천연동",
+"hero": "COLLAGE",
+"landing_key": "landing:insungclean:1141052000:하수구막힘",
+"live_http": null,
+"management_id": "LP0001463",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 서대문구 천연동",
+"service": "하수구막힘",
+"sido": "서울",
+"sigungu": "서대문구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC-%EC%B2%9C%EC%97%B0%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "충현동",
 "hero": "",
 "landing_key": "",
@@ -17280,6 +17331,23 @@
 },
 {
 "dong": "목동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1147010200:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001464",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 양천구 목동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "양천구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%96%91%EC%B2%9C%EA%B5%AC-%EB%AA%A9%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "목동",
 "hero": "",
 "landing_key": "",
 "live_http": 200,
@@ -17362,6 +17430,23 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC-%EC%98%81%EB%93%B1%ED%8F%AC%EB%B3%B8%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "영등포본동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1156051500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001465",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 영등포구 영등포본동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "영등포구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC-%EC%98%81%EB%93%B1%ED%8F%AC%EB%B3%B8%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "영등포본동",
@@ -17450,6 +17535,23 @@
 },
 {
 "dong": "후암동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1117051000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001466",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 용산구 후암동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "용산구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%9A%A9%EC%82%B0%EA%B5%AC-%ED%9B%84%EC%95%94%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "후암동",
 "hero": "",
 "landing_key": "landing:insungclean:1117051000:하수구막힘",
 "live_http": 200,
@@ -17498,6 +17600,23 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%9D%80%ED%8F%89%EA%B5%AC-%EB%85%B9%EB%B2%88%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "녹번동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1138051000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001467",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 은평구 녹번동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "은평구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%9D%80%ED%8F%89%EA%B5%AC-%EB%85%B9%EB%B2%88%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "녹번동",
@@ -17603,6 +17722,23 @@
 },
 {
 "dong": "청운효자동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1111051500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001468",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 종로구 청운효자동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "종로구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EC%B2%AD%EC%9A%B4%ED%9A%A8%EC%9E%90%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "청운효자동",
 "hero": "COLLAGE",
 "landing_key": "landing:insungclean:1111051500:집수정청소",
 "live_http": null,
@@ -17685,6 +17821,23 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%A4%91%EA%B5%AC-%EC%86%8C%EA%B3%B5%EB%8F%99-%EB%B3%80%EA%B8%B0%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "소공동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1114052000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001469",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 중구 소공동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "중구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%A4%91%EA%B5%AC-%EC%86%8C%EA%B3%B5%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "소공동",
@@ -23077,6 +23230,23 @@
 },
 {
 "dong": "예산읍",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:4481025000:맨홀막힘",
+"live_http": null,
+"management_id": "LP0001470",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "충남 예산군 예산읍",
+"service": "맨홀막힘",
+"sido": "충남",
+"sigungu": "예산군",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%B6%A9%EB%82%A8-%EC%98%88%EC%82%B0%EA%B5%B0-%EC%98%88%EC%82%B0%EC%9D%8D-%EB%A7%A8%ED%99%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "예산읍",
 "hero": "",
 "landing_key": "landing:insungclean:4481025000:변기막힘",
 "live_http": 200,
@@ -24811,9 +24981,15 @@
 }
 ],
 "supply": {
-"at": "2026-12-26T09:28:56+00:00",
+"at": "2026-12-26T14:54:28+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
+{
+"need": "PLAN",
+"service": "하수구막힘",
+"to": "LandingBuilder",
+"why": "미발행 계획 지역 없음"
+},
 {
 "need": "COLLAGE",
 "service": "싱크대막힘",
@@ -24883,7 +25059,7 @@
 "맨홀막힘": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 1,
+"remaining": 2,
 "remaining_dong": 0
 },
 "변기막힘": {
@@ -24895,8 +25071,8 @@
 "싱크대막힘": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 903,
-"remaining_dong": 903
+"remaining": 897,
+"remaining_dong": 897
 },
 "집수정청소": {
 "collages_ready": 0,
@@ -24905,13 +25081,13 @@
 "remaining_dong": 0
 },
 "하수구막힘": {
-"collages_ready": 123,
+"collages_ready": 121,
 "collages_unseen": 0,
-"remaining": 878,
-"remaining_dong": 878
+"remaining": 0,
+"remaining_dong": 0
 }
 }
 },
-"updated_at": "2026-12-26T09:28:56+00:00",
-"with_management_id": 1459
+"updated_at": "2026-12-26T14:54:28+00:00",
+"with_management_id": 1469
 }
