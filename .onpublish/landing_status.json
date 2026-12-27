@@ -1,7 +1,7 @@
 {
-"commit": "43438a8911616938c0b9e8edb297b29c416a8de5",
+"commit": "49910f03ab1afd2778cc0855867896187b977d80",
 "contract": "LANDING_STATUS_LINK_V1",
-"count": 1496,
+"count": 1506,
 "host": "ONPUBLISH 실행기",
 "management_id_duplicates": 0,
 "management_id_missing": 0,
@@ -2303,7 +2303,7 @@
 },
 {
 "dong": "산본동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:4141010400:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000369",
@@ -2762,7 +2762,7 @@
 },
 {
 "dong": "수정구 단대동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:4113159000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000381",
@@ -2898,7 +2898,7 @@
 },
 {
 "dong": "영통구 원천동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:4111755000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000383",
@@ -3442,7 +3442,7 @@
 },
 {
 "dong": "동안구 부흥동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:4117354000:하수구막힘",
 "live_http": 200,
 "management_id": "LP0000402",
@@ -16157,6 +16157,23 @@
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B4%80%EC%95%85%EA%B5%AC-%EB%B3%B4%EB%9D%BC%EB%A7%A4%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "성현동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1162056500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001498",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 관악구 성현동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "관악구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B4%80%EC%95%85%EA%B5%AC-%EC%84%B1%ED%98%84%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "청림동",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:1162054500:싱크대막힘",
@@ -16189,6 +16206,23 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B4%91%EC%A7%84%EA%B5%AC-%EA%B5%B0%EC%9E%90%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "중곡동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1121510100:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001499",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 광진구 중곡동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "광진구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EA%B4%91%EC%A7%84%EA%B5%AC-%EC%A4%91%EA%B3%A1%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "화양동",
@@ -16345,7 +16379,7 @@
 },
 {
 "dong": "신도림동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:1153051000:변기막힘",
 "live_http": 200,
 "management_id": "LP0000626",
@@ -16651,6 +16685,23 @@
 },
 {
 "dong": "하계동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1135010400:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001500",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 노원구 하계동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "노원구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%85%B8%EC%9B%90%EA%B5%AC-%ED%95%98%EA%B3%84%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "하계동",
 "hero": "",
 "landing_key": "",
 "live_http": 200,
@@ -16684,8 +16735,25 @@
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B4%89%EA%B5%AC-%EB%B0%A9%ED%95%99%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
-"dong": "창동",
+"dong": "쌍문동",
 "hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1132010500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001501",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 도봉구 쌍문동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "도봉구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B4%89%EA%B5%AC-%EC%8C%8D%EB%AC%B8%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "창동",
+"hero": "",
 "landing_key": "landing:insungclean:1132010700:누수탐지",
 "live_http": 200,
 "management_id": "LP0000639",
@@ -16905,6 +16973,23 @@
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC-%EC%9A%A9%EB%91%90%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
+"dong": "제기동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1123054500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001502",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 동대문구 제기동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "동대문구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC-%EC%A0%9C%EA%B8%B0%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "노량진동",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:1159010100:누수탐지",
@@ -16957,7 +17042,7 @@
 },
 {
 "dong": "노량진동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:1159010100:싱크대막힘",
 "live_http": 200,
 "management_id": "LP0000646",
@@ -17007,6 +17092,23 @@
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%82%AC%EB%8B%B9%EB%8F%99-%EC%A7%91%EC%88%98%EC%A0%95%EC%B2%AD%EC%86%8C/"
 },
 {
+"dong": "상도동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1159010200:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001503",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 동작구 상도동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "동작구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%83%81%EB%8F%84%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
 "dong": "공덕동",
 "hero": "ORIGINAL",
 "landing_key": "landing:insungclean:1144056500:싱크대막힘",
@@ -17022,6 +17124,23 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EA%B3%B5%EB%8D%95%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "도화동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1144058500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001504",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 마포구 도화동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "마포구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%84%ED%99%94%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "아현동",
@@ -17076,7 +17195,7 @@
 },
 {
 "dong": "아현동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:1144055500:싱크대막힘",
 "live_http": 200,
 "management_id": "LP0000650",
@@ -17246,6 +17365,23 @@
 },
 {
 "dong": "충현동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1141056500:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001505",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 서대문구 충현동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "서대문구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC-%EC%B6%A9%ED%98%84%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "충현동",
 "hero": "",
 "landing_key": "",
 "live_http": 200,
@@ -17263,7 +17399,7 @@
 },
 {
 "dong": "서초동",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:1165010800:누수탐지",
 "live_http": 200,
 "management_id": "LP0000655",
@@ -17362,6 +17498,23 @@
 "state": "live_verified",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%9C%EC%B4%88%EA%B5%AC-%EC%84%9C%EC%B4%88%EB%8F%99-%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "마장동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1120054000:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001506",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 성동구 마장동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "성동구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%B1%EB%8F%99%EA%B5%AC-%EB%A7%88%EC%9E%A5%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "왕십리도선동",
@@ -17549,6 +17702,23 @@
 "state": "deployed",
 "tracking": true,
 "url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%B1%EB%B6%81%EA%B5%AC-%EC%9E%A5%EC%9C%84%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
+},
+{
+"dong": "정릉동",
+"hero": "ORIGINAL",
+"landing_key": "landing:insungclean:1129013300:싱크대막힘",
+"live_http": null,
+"management_id": "LP0001507",
+"management_id_from": "ISSUED",
+"photos": 5,
+"rank": "",
+"region": "서울 성북구 정릉동",
+"service": "싱크대막힘",
+"sido": "서울",
+"sigungu": "성북구",
+"state": "deployed",
+"tracking": true,
+"url": "https://service.insungclean.com/pages/%EC%84%9C%EC%9A%B8-%EC%84%B1%EB%B6%81%EA%B5%AC-%EC%A0%95%EB%A6%89%EB%8F%99-%EC%8B%B1%ED%81%AC%EB%8C%80%EB%A7%89%ED%9E%98/"
 },
 {
 "dong": "정릉동",
@@ -19252,7 +19422,7 @@
 },
 {
 "dong": "북도면",
-"hero": "ORIGINAL",
+"hero": "",
 "landing_key": "landing:insungclean:2872031000:싱크대막힘",
 "live_http": 200,
 "management_id": "LP0000713",
@@ -25440,7 +25610,7 @@
 }
 ],
 "supply": {
-"at": "2026-12-27T16:37:50+00:00",
+"at": "2026-12-27T19:43:05+00:00",
 "contract": "ONPUBLISH_SUPPLY_V1",
 "low": [
 {
@@ -25518,8 +25688,8 @@
 "싱크대막힘": {
 "collages_ready": 0,
 "collages_unseen": 0,
-"remaining": 420,
-"remaining_dong": 420
+"remaining": 410,
+"remaining_dong": 410
 },
 "집수정청소": {
 "collages_ready": 0,
@@ -25535,6 +25705,6 @@
 }
 }
 },
-"updated_at": "2026-12-27T16:37:50+00:00",
-"with_management_id": 1496
+"updated_at": "2026-12-27T19:43:05+00:00",
+"with_management_id": 1506
 }
